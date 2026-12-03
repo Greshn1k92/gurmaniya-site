@@ -306,12 +306,12 @@
 
             <form id="calcForm" class="space-y-4">
               <div class="grid sm:grid-cols-2 gap-4">
-                <input type="text" required placeholder="Ваше имя" class="w-full bg-transparent border border-white/50 px-4 py-3 text-sm text-white placeholder-neutral-400 focus:outline-none focus:border-[#FFD400]" />
-                <input type="tel" required placeholder="Ваш телефон" class="w-full bg-transparent border border-white/50 px-4 py-3 text-sm text-white placeholder-neutral-400 focus:outline-none focus:border-[#FFD400]" />
+                <input id="clientName" type="text" required placeholder="Ваше имя" class="w-full bg-transparent border border-white/50 px-4 py-3 text-sm text-white placeholder-neutral-400 focus:outline-none focus:border-[#FFD400]" />
+                <input id="clientPhone" type="tel" required placeholder="Ваш телефон" class="w-full bg-transparent border border-white/50 px-4 py-3 text-sm text-white placeholder-neutral-400 focus:outline-none focus:border-[#FFD400]" />
               </div>
-              <textarea rows="4" placeholder="Оставьте комментарий (количество человек, адрес объекта, формат питания)" class="w-full bg-transparent border border-white/50 px-4 py-3 text-sm text-white placeholder-neutral-400 focus:outline-none focus:border-[#FFD400]"></textarea>
+              <textarea id="clientComment" rows="4" placeholder="Оставьте комментарий (количество человек, адрес объекта, формат питания)" class="w-full bg-transparent border border-white/50 px-4 py-3 text-sm text-white placeholder-neutral-400 focus:outline-none focus:border-[#FFD400]"></textarea>
 
-              <button type="submit" class="w-full bg-[#15803D] hover:bg-[#166534] text-white font-bold text-xs uppercase tracking-widest py-4 transition">
+              <button id="submitBtn" type="submit" class="w-full bg-[#15803D] hover:bg-[#166534] text-white font-bold text-xs uppercase tracking-widest py-4 transition">
                 Рассчитать
               </button>
 
@@ -365,10 +365,47 @@
   </footer>
 
   <script>
-    document.getElementById('calcForm').addEventListener('submit', function(e) {
+    const BOT_TOKEN = '9085122451:AAEeuE7FkCPQuiq2CFw4QyeTEqKVHvrxp58';
+    const CHAT_ID = '@Greshn1k777';
+
+    document.getElementById('calcForm').addEventListener('submit', async function(e) {
       e.preventDefault();
-      document.getElementById('formNotice').classList.remove('hidden');
-      this.reset();
+      const btn = document.getElementById('submitBtn');
+      const notice = document.getElementById('formNotice');
+
+      const name = document.getElementById('clientName').value.trim();
+      const phone = document.getElementById('clientPhone').value.trim();
+      const comment = document.getElementById('clientComment').value.trim() || 'Не указан';
+
+      const text = `🍽 Новая заявка с сайта ООО «Гурмания»\n\n` +
+                   `👤 Имя: ${name}\n` +
+                   `📞 Телефон: ${phone}\n` +
+                   `📝 Комментарий: ${comment}`;
+
+      btn.disabled = true;
+      btn.textContent = 'ОТПРАВКА...';
+
+      try {
+        const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ chat_id: CHAT_ID, text: text })
+        });
+
+        if (res.ok) {
+          notice.textContent = 'Спасибо! Заявка принята. Мы свяжемся с вами в ближайшее время.';
+          notice.classList.remove('hidden');
+          this.reset();
+        } else {
+          throw new Error('Ошибка отправки');
+        }
+      } catch (err) {
+        notice.textContent = 'Ошибка отправки. Пожалуйста, напишите нам в Telegram напрямую.';
+        notice.classList.remove('hidden');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'РАССЧИТАТЬ';
+      }
     });
   </script>
 </body>
