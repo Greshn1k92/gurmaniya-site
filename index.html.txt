@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ООО «Гурмания» — Корпоративное питание и организация столовых в Москве</title>
+  <meta name="description" content="Организация корпоративных столовых под ключ, доставка горячих обедов и исполнение госконтрактов по 44-ФЗ в Москве. 20+ лет опыта, соответствие СанПиН." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Шапка -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-emerald-700 text-white font-extrabold text-xl flex items-center justify-center">
+          Г
+        </div>
+        <div>
+          <span class="block font-bold text-lg tracking-tight text-slate-900 leading-none">ООО «Гурмания»</span>
+          <span class="text-xs text-slate-500">Оператор корпоративного питания</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#services" class="hover:text-emerald-700 transition">Услуги</a>
+        <a href="#flagship" class="hover:text-emerald-700 transition">Флагманский объект</a>
+        <a href="#cases" class="hover:text-emerald-700 transition">Опыт и контракты</a>
+        <a href="#quality" class="hover:text-emerald-700 transition">Контроль качества</a>
+        <a href="#calculator" class="hover:text-emerald-700 transition">Калькулятор</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <a href="#calculator" class="inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-emerald-700 hover:bg-emerald-800 rounded-lg transition shadow-sm">
+          Рассчитать бюджет
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Первый экран -->
+  <section class="relative bg-slate-900 text-white overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950 opacity-95"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-semibold uppercase tracking-wider mb-6">
+          Работаем в Москве • 44-ФЗ и B2B-сектор
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+          Корпоративное питание и управление столовыми <span class="text-emerald-400">под ключ</span>
+        </h1>
+        <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-10">
+          Запускаем пищеблоки полного цикла с нуля, организуем линии раздачи в бизнес-центрах класса «Б+» и обеспечиваем бесперебойную доставку горячих обедов для предприятий, школ и государственных структур.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#calculator" class="inline-flex items-center justify-center px-7 py-4 text-base font-semibold text-slate-950 bg-emerald-400 hover:bg-emerald-300 rounded-xl transition">
+            Получить коммерческое предложение
+          </a>
+          <a href="#cases" class="inline-flex items-center justify-center px-7 py-4 text-base font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/15 rounded-xl transition">
+            Смотреть реализованные проекты
+          </a>
+        </div>
+      </div>
+
+      <!-- Ключевые цифры -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-16 pt-12 border-t border-white/10">
+        <div>
+          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400">20+ лет</div>
+          <div class="text-sm text-slate-300 mt-1">опыта команды в индустрии общественного питания</div>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400">100+</div>
+          <div class="text-sm text-slate-300 mt-1">исполненных госконтрактов по 44-ФЗ с 2016 года</div>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400">900 чел.</div>
+          <div class="text-sm text-slate-300 mt-1">ежедневно обслуживаем на флагманском объекте</div>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400">100%</div>
+          <div class="text-sm text-slate-300 mt-1">соответствие требованиям СанПиН и ХАССП</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section id="services" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-14">
+        <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Направления работы</h2>
+        <p class="mt-4 text-lg text-slate-600">Выстраиваем прозрачную экономику питания без скрытых наценок: от проектирования цехов до ежедневного отчета по талонной системе.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-600/50 transition">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 font-bold text-lg flex items-center justify-center mb-6">01</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Управление столовыми в БЦ класса «Б+»</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Берем на себя операционное управление пищеблоком, подбор и обучение персонала, закупку сырья, ценообразование и обслуживание арендаторов бизнес-центра через современную линию раздачи.
+          </p>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-600/50 transition">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 font-bold text-lg flex items-center justify-center mb-6">02</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Открытие объектов питания с нуля</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Проектируем и запускаем столовые, кафе и буфеты под ключ: зонирование помещений под нормы СанПиН (горячий, мясной, холодный и овощной цеха), подбор оборудования и запуск технологических карт.
+          </p>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-600/50 transition">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 font-bold text-lg flex items-center justify-center mb-6">03</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Доставка корпоративных обедов</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Ежедневная доставка горячих комплексных рационов в индивидуальной герметичной упаковке или гастроемкостях для офисов, производственных площадок и действующих столовых от 30 до 2 500 порций.
+          </p>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-600/50 transition">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 font-bold text-lg flex items-center justify-center mb-6">04</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Государственные контракты (44-ФЗ / 223-ФЗ)</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Полное юридическое и бухгалтерское сопровождение тендеров: строгий учет с НДС, акты сверки, соблюдение утвержденного цикличного меню и выходных нормативов каждой порции.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Флагманский комплекс -->
+  <section id="flagship" class="py-20 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+          <span class="text-emerald-400 font-semibold text-sm uppercase tracking-wider">Флагманская площадка</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 mb-6">Столовая полного цикла в БЦ «ПОЛЛАРС»</h2>
+          <p class="text-slate-300 text-lg leading-relaxed mb-6">
+            На базе бизнес-центра класса «Б+» «ПОЛЛАРС» (общая площадь комплекса 56 000 м²) мы организовали современное производство площадью <strong class="text-white">554 м²</strong>.
+          </p>
+          <ul class="space-y-4 text-slate-300">
+            <li class="flex items-start gap-3">
+              <span class="text-emerald-400 font-bold">✓</span>
+              <span><strong class="text-white">900 человек ежедневно:</strong> обслуживаем 400 сотрудников бизнес-центра в зале и формируем 500 рационов для выездных контрактных клиентов.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-emerald-400 font-bold">✓</span>
+              <span><strong class="text-white">Полное цеховое деление:</strong> оборудованы отдельные горячий, мясной, холодный и овощной цеха в строгом соответствии с санитарными правилами.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-emerald-400 font-bold">✓</span>
+              <span><strong class="text-white">Автоматизированный учет:</strong> внедрена система корпоративных талонов и электронного контроля порционирования.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-5 bg-slate-800/80 border border-slate-700 rounded-2xl p-8">
+          <h3 class="text-xl font-bold mb-6 border-b border-slate-700 pb-4">Мощность площадки</h3>
+          <div class="space-y-5">
+            <div class="flex justify-between items-center">
+              <span class="text-slate-400">Площадь пищеблока и зала</span>
+              <span class="font-bold text-lg">554 м²</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-slate-400">Питание на линии раздачи</span>
+              <span class="font-bold text-lg">400 чел./день</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-slate-400">Доставка по контрактам</span>
+              <span class="font-bold text-lg">500 порций/день</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-slate-400">Квалификация поваров</span>
+              <span class="font-bold text-lg">не ниже 4 разряда</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Кейсы и контракты -->
+  <section id="cases" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-14">
+        <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Опыт реализации проектов</h2>
+        <p class="mt-4 text-lg text-slate-600">Работаем с государственными ведомствами, образовательными учреждениями и коммерческими заказчиками Москвы.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <span class="inline-block px-2.5 py-1 text-xs font-semibold bg-blue-50 text-blue-700 rounded-md mb-4">Госконтракт</span>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">ГУ МЧС России по г. Москве</h3>
+          <p class="text-sm text-slate-600">Обеспечение бесперебойного горячего питания личного состава с соблюдением ведомственных нормативов калорийности и графика выдачи.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <span class="inline-block px-2.
