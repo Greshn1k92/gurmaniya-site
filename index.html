@@ -3,299 +3,266 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ООО «Гурмания» — Корпоративное питание и организация столовых в Москве</title>
-  <meta name="description" content="Организация корпоративных столовых под ключ, доставка горячих обедов и исполнение госконтрактов по 44-ФЗ в Москве. 20+ лет опыта, соответствие СанПиН." />
+  <title>ООО «Гурмания» — Оператор корпоративного питания в Москве</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     body { font-family: 'Inter', sans-serif; }
+    @keyframes spinSlow { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    .animate-spin-slow { animation: spinSlow 18s linear infinite; }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-900 antialiased">
+<body class="bg-white text-neutral-900 antialiased">
 
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+  <!-- Шапка -->
+  <header class="sticky top-0 z-50 bg-black text-white border-b border-neutral-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-lg bg-emerald-700 text-white font-extrabold text-xl flex items-center justify-center">Г</div>
-        <div>
-          <span class="block font-bold text-lg tracking-tight text-slate-900 leading-none">ООО «Гурмания»</span>
-          <span class="text-xs text-slate-500">Оператор корпоративного питания</span>
-        </div>
+      <a href="#" class="leading-tight">
+        <span class="block text-[#FFD400] font-extrabold text-xl tracking-tight">ООО «Гурмания»</span>
+        <span class="block text-[#FFD400] font-bold text-sm tracking-tight">корпоративное питание</span>
       </a>
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
-        <a href="#services" class="hover:text-emerald-700 transition">Услуги</a>
-        <a href="#flagship" class="hover:text-emerald-700 transition">Флагманский объект</a>
-        <a href="#cases" class="hover:text-emerald-700 transition">Опыт и контракты</a>
-        <a href="#quality" class="hover:text-emerald-700 transition">Контроль качества</a>
-        <a href="#calculator" class="hover:text-emerald-700 transition">Калькулятор</a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-xs font-semibold uppercase tracking-wider text-white">
+        <a href="#about" class="hover:text-[#FFD400] transition">О компании</a>
+        <a href="#advantages" class="hover:text-[#FFD400] transition">Преимущества</a>
+        <a href="#directions" class="hover:text-[#FFD400] transition">Направления</a>
+        <a href="#request" class="hover:text-[#FFD400] transition">Заявка</a>
+        <a href="#contacts" class="hover:text-[#FFD400] transition">Контакты</a>
       </nav>
-      <div class="flex items-center gap-4">
-        <a href="#calculator" class="inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-emerald-700 hover:bg-emerald-800 rounded-lg transition shadow-sm">
-          Рассчитать бюджет
-        </a>
-      </div>
+
+      <a href="tel:+74950000000" class="bg-[#15803D] hover:bg-[#166534] text-white font-bold text-sm px-6 py-3 transition">
+        +7 (495) 000-00-00
+      </a>
     </div>
   </header>
 
-  <section class="relative bg-slate-900 text-white overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950 opacity-95"></div>
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+  <!-- Первый экран -->
+  <section class="relative bg-neutral-950 text-white min-h-[640px] flex items-center overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1920&q=80" alt="Линия раздачи" class="absolute inset-0 w-full h-full object-cover opacity-35" />
+    <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/75 to-black/50"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
       <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-semibold uppercase tracking-wider mb-6">
-          Работаем в Москве • 44-ФЗ и B2B-сектор
-        </div>
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
-          Корпоративное питание и управление столовыми <span class="text-emerald-400">под ключ</span>
+        <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-[#FFD400] leading-[1.05] tracking-tight mb-6">
+          ООО «Гурмания»<br>менеджмент
         </h1>
-        <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-10">
-          Запускаем пищеблоки полного цикла с нуля, организуем линии раздачи в бизнес-центрах класса «Б+» и обеспечиваем бесперебойную доставку горячих обедов для предприятий, школ и государственных структур.
+        <p class="text-xl sm:text-2xl text-neutral-200 font-normal leading-snug mb-12">
+          Оператор корпоративного питания<br>в Москве и Московской области
         </p>
-        <div class="flex flex-col sm:flex-row gap-4">
-          <a href="#calculator" class="inline-flex items-center justify-center px-7 py-4 text-base font-semibold text-slate-950 bg-emerald-400 hover:bg-emerald-300 rounded-xl transition">
-            Получить коммерческое предложение
-          </a>
-          <a href="#cases" class="inline-flex items-center justify-center px-7 py-4 text-base font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/15 rounded-xl transition">
-            Смотреть реализованные проекты
-          </a>
+      </div>
+
+      <!-- 4 цифры -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mb-12">
+        <div class="flex items-center gap-3">
+          <span class="text-4xl sm:text-5xl font-extrabold text-[#FFD400]">20+</span>
+          <span class="text-xs sm:text-sm text-neutral-200 leading-tight">лет опыта<br>на рынке<br>питания</span>
+        </div>
+        <div class="flex items-center gap-3 border-l border-white/20 pl-4">
+          <span class="text-4xl sm:text-5xl font-extrabold text-[#FFD400]">100+</span>
+          <span class="text-xs sm:text-sm text-neutral-200 leading-tight">исполненных<br>госконтрактов<br>по 44-ФЗ</span>
+        </div>
+        <div class="flex items-center gap-3 lg:border-l lg:border-white/20 lg:pl-4">
+          <span class="text-4xl sm:text-5xl font-extrabold text-[#FFD400]">900+</span>
+          <span class="text-xs sm:text-sm text-neutral-200 leading-tight">человек<br>обслуживаем<br>ежедневно</span>
+        </div>
+        <div class="flex items-center gap-3 border-l border-white/20 pl-4">
+          <span class="text-4xl sm:text-5xl font-extrabold text-[#FFD400]">554</span>
+          <span class="text-xs sm:text-sm text-neutral-200 leading-tight">м² площадь<br>пищеблока<br>БЦ «ПОЛЛАРС»</span>
         </div>
       </div>
 
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-16 pt-12 border-t border-white/10">
-        <div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400">20+ лет</div>
-          <div class="text-sm text-slate-300 mt-1">опыта команды в индустрии общественного питания</div>
-        </div>
-        <div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400">100+</div>
-          <div class="text-sm text-slate-300 mt-1">исполненных госконтрактов по 44-ФЗ с 2016 года</div>
-        </div>
-        <div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400">900 чел.</div>
-          <div class="text-sm text-slate-300 mt-1">ежедневно обслуживаем на флагманском объекте</div>
-        </div>
-        <div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400">100%</div>
-          <div class="text-sm text-slate-300 mt-1">соответствие требованиям СанПиН и ХАССП</div>
-        </div>
+      <!-- Кнопки + круглая печать Telegram -->
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="#request" class="bg-[#15803D] hover:bg-[#166534] text-white font-bold text-xs uppercase tracking-widest px-10 py-5 transition">
+          Консультация
+        </a>
+        <a href="tel:+74950000000" class="border border-white/50 hover:border-[#FFD400] hover:text-[#FFD400] text-white font-semibold text-sm px-9 py-4 transition">
+          +7 (495) 000-00-00
+        </a>
+
+        <a href="https://t.me/" target="_blank" rel="noopener" class="ml-auto sm:ml-6 relative w-28 h-28 flex items-center justify-center group" title="Задать вопрос в Telegram">
+          <svg viewBox="0 0 120 120" class="w-full h-full animate-spin-slow">
+            <defs>
+              <path id="circlePath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+            </defs>
+            <text fill="#ffffff" font-size="9.5" font-weight="600" letter-spacing="2.4">
+              <textPath href="#circlePath" startOffset="0%">ЗАДАТЬ ВОПРОС В TELEGRAM •</textPath>
+            </text>
+          </svg>
+          <span class="absolute w-11 h-11 rounded-full bg-white text-black flex items-center justify-center group-hover:bg-[#FFD400] transition">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          </span>
+        </a>
       </div>
     </div>
   </section>
-
-  <section id="services" class="py-20 bg-white">
+  <!-- О компании -->
+  <section id="about" class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl mb-14">
-        <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Направления работы</h2>
-        <p class="mt-4 text-lg text-slate-600">Выстраиваем прозрачную экономику питания без скрытых наценок: от проектирования цехов до ежедневного отчета по талонной системе.</p>
+      <div class="w-full h-56 sm:h-72 overflow-hidden mb-14">
+        <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&w=1600&q=80" alt="Производство и фасовка рационов" class="w-full h-full object-cover" />
       </div>
-      <div class="grid md:grid-cols-2 gap-8">
-        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-600/50 transition">
-          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 font-bold text-lg flex items-center justify-center mb-6">01</div>
-          <h3 class="text-xl font-bold text-slate-900 mb-3">Управление столовыми в БЦ класса «Б+»</h3>
-          <p class="text-slate-600 leading-relaxed">Берем на себя операционное управление пищеблоком, подбор и обучение персонала, закупку сырья, ценообразование и обслуживание арендаторов бизнес-центра через современную линию раздачи.</p>
-        </div>
-        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-600/50 transition">
-          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 font-bold text-lg flex items-center justify-center mb-6">02</div>
-          <h3 class="text-xl font-bold text-slate-900 mb-3">Открытие объектов питания с нуля</h3>
-          <p class="text-slate-600 leading-relaxed">Проектируем и запускаем столовые, кафе и буфеты под ключ: зонирование помещений под нормы СанПиН (горячий, мясной, холодный и овощной цеха), подбор оборудования и запуск технологических карт.</p>
-        </div>
-        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-600/50 transition">
-          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 font-bold text-lg flex items-center justify-center mb-6">03</div>
-          <h3 class="text-xl font-bold text-slate-900 mb-3">Доставка корпоративных обедов</h3>
-          <p class="text-slate-600 leading-relaxed">Ежедневная доставка горячих комплексных рационов в индивидуальной герметичной упаковке или гастроемкостях для офисов, производственных площадок и действующих столовых от 30 до 2 500 порций.</p>
-        </div>
-        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-600/50 transition">
-          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 font-bold text-lg flex items-center justify-center mb-6">04</div>
-          <h3 class="text-xl font-bold text-slate-900 mb-3">Государственные контракты (44-ФЗ / 223-ФЗ)</h3>
-          <p class="text-slate-600 leading-relaxed">Полное юридическое и бухгалтерское сопровождение тендеров: строгий учет с НДС, акты сверки, соблюдение утвержденного цикличного меню и выходных нормативов каждой порции.</p>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <section id="flagship" class="py-20 bg-slate-900 text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-12 items-center">
-        <div class="lg:col-span-7">
-          <span class="text-emerald-400 font-semibold text-sm uppercase tracking-wider">Флагманская площадка</span>
-          <h2 class="text-3xl sm:text-4xl font-bold mt-2 mb-6">Столовая полного цикла в БЦ «ПОЛЛАРС»</h2>
-          <p class="text-slate-300 text-lg leading-relaxed mb-6">
-            На базе бизнес-центра класса «Б+» «ПОЛЛАРС» (общая площадь комплекса 56 000 м²) мы организовали современное производство площадью <strong class="text-white">554 м²</strong>.
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5">
+          <h2 class="text-4xl sm:text-5xl font-bold text-[#15803D] tracking-tight">О компании</h2>
+        </div>
+        <div class="lg:col-span-7 space-y-5 text-neutral-600 leading-relaxed">
+          <p class="text-xl sm:text-2xl font-medium text-neutral-900 leading-snug">
+            ООО «Гурмания» — оператор корпоративного питания, объединяющий современное производство и 20-летний управленческий опыт команды в Москве.
           </p>
-          <ul class="space-y-4 text-slate-300">
-            <li class="flex items-start gap-3">
-              <span class="text-emerald-400 font-bold">✓</span>
-              <span><strong class="text-white">900 человек ежедневно:</strong> обслуживаем 400 сотрудников бизнес-центра в зале и формируем 500 рационов для выездных контрактных клиентов.</span>
-            </li>
-            <li class="flex items-start gap-3">
-              <span class="text-emerald-400 font-bold">✓</span>
-              <span><strong class="text-white">Полное цеховое деление:</strong> оборудованы отдельные горячий, мясной, холодный и овощной цеха в строгом соответствии с санитарными правилами.</span>
-            </li>
-            <li class="flex items-start gap-3">
-              <span class="text-emerald-400 font-bold">✓</span>
-              <span><strong class="text-white">Автоматизированный учет:</strong> внедрена система корпоративных талонов и электронного контроля порционирования.</span>
-            </li>
-          </ul>
-        </div>
-        <div class="lg:col-span-5 bg-slate-800/80 border border-slate-700 rounded-2xl p-8">
-          <h3 class="text-xl font-bold mb-6 border-b border-slate-700 pb-4">Мощность площадки</h3>
-          <div class="space-y-5">
-            <div class="flex justify-between items-center">
-              <span class="text-slate-400">Площадь пищеблока и зала</span>
-              <span class="font-bold text-lg">554 м²</span>
-            </div>
-            <div class="flex justify-between items-center">
-              <span class="text-slate-400">Питание на линии раздачи</span>
-              <span class="font-bold text-lg">400 чел./день</span>
-            </div>
-            <div class="flex justify-between items-center">
-              <span class="text-slate-400">Доставка по контрактам</span>
-              <span class="font-bold text-lg">500 порций/день</span>
-            </div>
-            <div class="flex justify-between items-center">
-              <span class="text-slate-400">Квалификация поваров</span>
-              <span class="font-bold text-lg">не ниже 4 разряда</span>
-            </div>
-          </div>
+          <p>
+            Мы специализируемся на организации столовых в бизнес-центрах класса «Б+», запуске пищеблоков с нуля и ежедневной доставке горячих рационов для государственных и коммерческих заказчиков. Флагманская площадка компании площадью 554 м² расположена в БЦ «ПОЛЛАРС» и ежедневно обслуживает 900 человек.
+          </p>
+          <p>
+            В портфеле компании — более 100 исполненных государственных контрактов по 44-ФЗ с 2016 года, сотрудничество с ГУ МЧС России по г. Москве, ЦУКС «Лидер», частной школой «Эрудит», а также коммерческие поставки 300+ горячих блюд ежедневно для действующих столовых.
+          </p>
+          <p>
+            Ассортимент и технологические карты позволяют формировать сбалансированное цикличное меню под бюджет заказчика с соблюдением всех требований СанПиН, ХАССП и прозрачным документооборотом с НДС.
+          </p>
         </div>
       </div>
     </div>
   </section>
-  <section id="cases" class="py-20 bg-slate-50">
+
+  <!-- Наши преимущества -->
+  <section id="advantages" class="py-20 bg-neutral-50 border-t border-neutral-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl mb-14">
-        <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Опыт реализации проектов</h2>
-        <p class="mt-4 text-lg text-slate-600">Работаем с государственными ведомствами, образовательными учреждениями и коммерческими заказчиками Москвы.</p>
+      <div class="grid lg:grid-cols-12 gap-10 items-center mb-14">
+        <div class="lg:col-span-5">
+          <h2 class="text-4xl sm:text-5xl font-bold text-[#15803D] leading-tight tracking-tight">
+            Наши<br>преимущества
+          </h2>
+        </div>
+        <div class="lg:col-span-7 h-56 sm:h-64 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1577106263724-2c8e03bfe9cf?auto=format&fit=crop&w=1200&q=80" alt="Кухонное производство" class="w-full h-full object-cover" />
+        </div>
       </div>
+
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <span class="inline-block px-2.5 py-1 text-xs font-semibold bg-blue-50 text-blue-700 rounded-md mb-4">Госконтракт</span>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">ГУ МЧС России по г. Москве</h3>
-          <p class="text-sm text-slate-600">Обеспечение бесперебойного горячего питания личного состава с соблюдением ведомственных нормативов калорийности и графика выдачи.</p>
+        <div class="bg-white border border-neutral-300 p-8">
+          <div class="w-12 h-0.5 bg-[#15803D] mb-4"></div>
+          <div class="text-xs text-neutral-400 font-semibold mb-4">01</div>
+          <h3 class="text-2xl font-normal text-neutral-900 leading-snug mb-4">Опыт<br>работы</h3>
+          <p class="text-sm text-neutral-500 leading-relaxed">Более 20 лет управленческого опыта в индустрии общественного питания и свыше 100 исполненных госконтрактов.</p>
         </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <span class="inline-block px-2.5 py-1 text-xs font-semibold bg-blue-50 text-blue-700 rounded-md mb-4">Госконтракт</span>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">ЦУКС «Лидер»</h3>
-          <p class="text-sm text-slate-600">Организация регулярного питания сотрудников центра управления в кризисных ситуациях по утвержденному циклическому меню.</p>
+
+        <div class="bg-white border border-neutral-300 p-8">
+          <div class="w-12 h-0.5 bg-[#15803D] mb-4"></div>
+          <div class="text-xs text-neutral-400 font-semibold mb-4">02</div>
+          <h3 class="text-2xl font-normal text-neutral-900 leading-snug mb-4">Собственный<br>пищеблок</h3>
+          <p class="text-sm text-neutral-500 leading-relaxed">Производство полного цикла 554 м² в БЦ «ПОЛЛАРС» с разделением на горячий, мясной, холодный и овощной цеха.</p>
         </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <span class="inline-block px-2.5 py-1 text-xs font-semibold bg-emerald-50 text-emerald-700 rounded-md mb-4">Масштабный проект</span>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">Дирекция соцзащиты населения</h3>
-          <p class="text-sm text-slate-600">Успешное исполнение контрактов с ежедневным охватом до 2 500 человек и строгой отчетностью по каждой отгруженной единице.</p>
+
+        <div class="bg-white border border-neutral-300 p-8">
+          <div class="w-12 h-0.5 bg-[#15803D] mb-4"></div>
+          <div class="text-xs text-neutral-400 font-semibold mb-4">03</div>
+          <h3 class="text-2xl font-normal text-neutral-900 leading-snug mb-4">Штатный<br>санитарный врач</h3>
+          <p class="text-sm text-neutral-500 leading-relaxed">Ежедневный бракераж готовой продукции, контроль температурных режимов и работа через системы «Меркурий» и «Честный ЗНАК».</p>
         </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <span class="inline-block px-2.5 py-1 text-xs font-semibold bg-amber-50 text-amber-700 rounded-md mb-4">Образование</span>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">Частная школа «Эрудит»</h3>
-          <p class="text-sm text-slate-600">Организация сбалансированного детского и подросткового питания с учетом требований безопасности и гипоаллергенности.</p>
+
+        <div class="bg-white border border-neutral-300 p-8">
+          <div class="w-12 h-0.5 bg-[#15803D] mb-4"></div>
+          <div class="text-xs text-neutral-400 font-semibold mb-4">04</div>
+          <h3 class="text-2xl font-normal text-neutral-900 leading-snug mb-4">Надёжная<br>логистика</h3>
+          <p class="text-sm text-neutral-500 leading-relaxed">Бесперебойная ежедневная доставка горячих блюд в термобоксах и индивидуальной упаковке строго к обеденному перерыву.</p>
         </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <span class="inline-block px-2.5 py-1 text-xs font-semibold bg-purple-50 text-purple-700 rounded-md mb-4">B2B-поставки</span>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">ИП Пирумян Р. А.</h3>
-          <p class="text-sm text-slate-600">Коммерческий договор на ежедневную поставку 300+ готовых горячих блюд в действующую столовую точно к началу обеденного перерыва.</p>
+
+        <div class="bg-white border border-neutral-300 p-8">
+          <div class="w-12 h-0.5 bg-[#15803D] mb-4"></div>
+          <div class="text-xs text-neutral-400 font-semibold mb-4">05</div>
+          <h3 class="text-2xl font-normal text-neutral-900 leading-snug mb-4">Гибкая<br>экономика</h3>
+          <p class="text-sm text-neutral-500 leading-relaxed">Прозрачное ценообразование, работа с НДС, учет по корпоративным талонам и адаптация меню под бюджет заказчика.</p>
         </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <span class="inline-block px-2.5 py-1 text-xs font-semibold bg-slate-100 text-slate-700 rounded-md mb-4">Бизнес-центр</span>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">БЦ «ПОЛЛАРС» (Класс «Б+»)</h3>
-          <p class="text-sm text-slate-600">Комплексное обслуживание 400 сотрудников резидентов БЦ на линии раздачи площадью 554 м².</p>
+
+        <div class="bg-white border border-neutral-300 p-8">
+          <div class="w-12 h-0.5 bg-[#15803D] mb-4"></div>
+          <div class="text-xs text-neutral-400 font-semibold mb-4">06</div>
+          <h3 class="text-2xl font-normal text-neutral-900 leading-snug mb-4">Квалифицированный<br>персонал</h3>
+          <p class="text-sm text-neutral-500 leading-relaxed">В штате работают повара не ниже 4-го разряда с действующими медицинскими книжками и регулярной аттестацией.</p>
         </div>
       </div>
     </div>
   </section>
-
-  <section id="quality" class="py-20 bg-white border-y border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl mb-12">
-        <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Стандарты безопасности и учета</h2>
-        <p class="mt-4 text-lg text-slate-600">Снимаем с заказчика все риски, связанные с проверками Роспотребнадзора и бухгалтерским закрытием.</p>
-      </div>
-      <div class="grid md:grid-cols-3 gap-8">
-        <div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">Штатный санитарный врач</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">Ежедневный бракераж готовой продукции перед отправкой и выходом на линию раздачи, контроль температурных режимов хранения и ведение санитарных журналов.</p>
-        </div>
-        <div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">Проверенные поставщики</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">Работаем напрямую с сертифицированными производителями сырья через систему «Меркурий» и «Честный ЗНАК». Входной контроль каждой партии мяса, птицы и овощей.</p>
-        </div>
-        <div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2">Прозрачный документооборот</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">Работаем с НДС, предоставляем детальные ведомости отгрузки, закрывающие УПД, акты сверки и гибко адаптируем меню под бюджет заказчика.</p>
-        </div>
+  <!-- Направления работы -->
+  <section id="directions" class="bg-white">
+    <div class="relative bg-neutral-900 py-24 overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1920&q=80" alt="Направления работы" class="absolute inset-0 w-full h-full object-cover opacity-35" />
+      <div class="absolute inset-0 bg-black/55"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#FFD400] tracking-tight">Направления работы</h2>
       </div>
     </div>
-  </section>
 
-  <section id="calculator" class="py-20 bg-slate-50">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-white rounded-3xl shadow-lg border border-slate-200 overflow-hidden">
-        <div class="p-8 sm:p-10 bg-emerald-800 text-white">
-          <h2 class="text-2xl sm:text-3xl font-bold">Калькулятор корпоративного питания</h2>
-          <p class="text-emerald-100 mt-2">Рассчитайте ориентировочный бюджет на организацию обедов для вашей компании.</p>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-20">
+      <div>
+        <div class="w-full h-56 sm:h-64 overflow-hidden mb-8">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80" alt="Столовые в бизнес-центрах" class="w-full h-full object-cover" />
         </div>
-        <div class="p-8 sm:p-10 grid lg:grid-cols-12 gap-10">
-          <div class="lg:col-span-7 space-y-6">
-            <div>
-              <label class="block text-sm font-semibold text-slate-700 mb-2">Формат обслуживания</label>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <button type="button" data-format="Доставка комплексных обедов" class="format-btn active px-4 py-3 text-left rounded-xl border-2 border-emerald-600 bg-emerald-50 text-emerald-900 font-medium text-sm transition">
-                  Доставка обедов в офис / на объект
-                </button>
-                <button type="button" data-format="Организация столовой на территории" class="format-btn px-4 py-3 text-left rounded-xl border border-slate-200 hover:border-slate-300 text-slate-700 font-medium text-sm transition">
-                  Столовая / буфет на территории
-                </button>
-              </div>
-            </div>
-            <div>
-              <div class="flex justify-between text-sm font-semibold text-slate-700 mb-2">
-                <span>Количество питающихся сотрудников</span>
-                <span id="peopleCountLabel" class="text-emerald-700 font-bold text-base">150 чел.</span>
-              </div>
-              <input id="peopleRange" type="range" min="30" max="2500" step="10" value="150" class="w-full accent-emerald-700 cursor-pointer" />
-              <div class="flex justify-between text-xs text-slate-400 mt-1">
-                <span>30 чел.</span>
-                <span>500 чел.</span>
-                <span>1 500 чел.</span>
-                <span>2 500 чел.</span>
-              </div>
-            </div>
-            <div>
-              <label class="block text-sm font-semibold text-slate-700 mb-2">Тариф комплексного обеда</label>
-              <div class="grid grid-cols-2 gap-3">
-                <button type="button" data-price="400" class="price-btn active px-4 py-3 rounded-xl border-2 border-emerald-600 bg-emerald-50 text-left transition">
-                  <div class="font-bold text-slate-900">400 ₽ / порция</div>
-                  <div class="text-xs text-slate-600">Стандарт (салат, суп, горячее, напиток)</div>
-                </button>
-                <button type="button" data-price="420" class="price-btn px-4 py-3 rounded-xl border border-slate-200 hover:border-slate-300 text-left transition">
-                  <div class="font-bold text-slate-900">420 ₽ / порция</div>
-                  <div class="text-xs text-slate-600">Расширенный (увеличенный выход мяса)</div>
-                </button>
-              </div>
-            </div>
-            <div>
-              <label class="block text-sm font-semibold text-slate-700 mb-2">Рабочих дней в месяц</label>
-              <select id="daysSelect" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm font-medium text-slate-800 focus:outline-none focus:border-emerald-600">
-                <option value="22" selected>22 дня (пятидневная рабочая неделя)</option>
-                <option value="30">30 дней (ежедневный график / сменная работа)</option>
-              </select>
-            </div>
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5">
+            <h3 class="text-3xl sm:text-4xl font-bold text-[#15803D] leading-tight">Столовые в БЦ<br>класса «Б+»</h3>
           </div>
-          <div class="lg:col-span-5 bg-slate-50 p-6 rounded-2xl border border-slate-200 flex flex-col justify-between">
-            <div>
-              <div class="text-sm text-slate-500">Ориентировочный бюджет в день:</div>
-              <div id="dailyTotal" class="text-2xl font-bold text-slate-900 mt-1">60 000 ₽</div>
-              <div class="text-sm text-slate-500 mt-4">Ориентировочный бюджет в месяц:</div>
-              <div id="monthlyTotal" class="text-3xl font-extrabold text-emerald-700 mt-1">1 320 000 ₽</div>
-              <p class="text-xs text-slate-400 mt-2">* Точная стоимость зависит от логистики, упаковки и системы налогообложения.</p>
-            </div>
-            <form id="leadForm" class="mt-6 space-y-3 pt-6 border-t border-slate-200">
-              <input type="text" required placeholder="Ваше имя или компания" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-emerald-600" />
-              <input type="tel" required placeholder="+7 (___) ___-__-__" class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-emerald-600" />
-              <button type="submit" class="w-full py-3 px-4 bg-emerald-700 hover:bg-emerald-800 text-white font-semibold rounded-lg text-sm transition shadow-sm">
-                Запросить точный расчет и меню
+          <div class="lg:col-span-7 text-neutral-600 text-base leading-relaxed">
+            ООО «Гурмания» берет на себя полное операционное управление корпоративными столовыми в бизнес-центрах класса «Б+» и запуск объектов питания с нуля. Проектируем зонирование цехов под нормы СанПиН, оснащаем линию раздачи, формируем ассортимент бизнес-ланчей и внедряем талонную систему учета для резидентов.
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-neutral-200 pt-16">
+        <div class="w-full h-56 sm:h-64 overflow-hidden mb-8">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1600&q=80" alt="Доставка горячих обедов и госконтракты" class="w-full h-full object-cover" />
+        </div>
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5">
+            <h3 class="text-3xl sm:text-4xl font-bold text-[#15803D] leading-tight">Доставка обедов<br>и госконтракты</h3>
+          </div>
+          <div class="lg:col-span-7 text-neutral-600 text-base leading-relaxed">
+            Организуем ежедневную доставку комплексных обедов от 30 до 2 500 порций в индивидуальных герметичных контейнерах или гастроемкостях. Исполняем государственные контракты по 44-ФЗ и договоры с образовательными учреждениями, ведомствами и коммерческими предприятиями Москвы.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Онлайн-расчёт стоимости питания -->
+  <section id="request" class="relative bg-neutral-950 text-white py-24 overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1920&q=80" alt="Ланч-боксы" class="absolute inset-0 w-full h-full object-cover opacity-30" />
+    <div class="absolute inset-0 bg-black/70"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6">
+          <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#FFD400] leading-tight tracking-tight">
+            Онлайн-<br>расчёт стоимости<br>питания
+          </h2>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="border border-white/40 bg-black/50 backdrop-blur-sm p-8 sm:p-10">
+            <h3 class="text-3xl font-normal text-center text-white mb-2">Оставьте заявку</h3>
+            <p class="text-sm text-center text-neutral-300 mb-8">Мы произведем онлайн-расчёт стоимости</p>
+
+            <form id="calcForm" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <input type="text" required placeholder="Ваше имя" class="w-full bg-transparent border border-white/50 px-4 py-3 text-sm text-white placeholder-neutral-400 focus:outline-none focus:border-[#FFD400]" />
+                <input type="tel" required placeholder="Ваш телефон" class="w-full bg-transparent border border-white/50 px-4 py-3 text-sm text-white placeholder-neutral-400 focus:outline-none focus:border-[#FFD400]" />
+              </div>
+              <textarea rows="4" placeholder="Оставьте комментарий (количество человек, адрес объекта, формат питания)" class="w-full bg-transparent border border-white/50 px-4 py-3 text-sm text-white placeholder-neutral-400 focus:outline-none focus:border-[#FFD400]"></textarea>
+
+              <button type="submit" class="w-full bg-[#15803D] hover:bg-[#166534] text-white font-bold text-xs uppercase tracking-widest py-4 transition">
+                Рассчитать
               </button>
-              <div id="formSuccess" class="hidden text-xs font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg p-3">
-                Заявка сформирована. Мы свяжемся с вами в рабочее время для согласования меню и условий.
+
+              <label class="flex items-start gap-2.5 text-xs text-neutral-400 pt-1 cursor-pointer">
+                <input type="checkbox" required checked class="mt-0.5 accent-[#15803D]" />
+                <span>Я принимаю условия обработки персональных данных.</span>
+              </label>
+
+              <div id="formNotice" class="hidden text-sm text-[#FFD400] border border-[#FFD400]/40 bg-[#FFD400]/10 p-3 text-center">
+                Спасибо! Заявка принята. Мы свяжемся с вами в ближайшее время.
               </div>
             </form>
           </div>
@@ -304,78 +271,46 @@
     </div>
   </section>
 
-  <footer class="bg-slate-950 text-slate-400 py-12">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
-      <div>
-        <div class="text-white font-bold text-lg">ООО «Гурмания»</div>
-        <div class="text-sm mt-1">Организация корпоративного питания, управление столовыми и госконтракты в Москве</div>
+  <!-- Контакты -->
+  <footer id="contacts" class="bg-black text-white py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-6">
+          <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#FFD400] tracking-tight">Контакты</h2>
+        </div>
+
+        <div class="lg:col-span-6 space-y-6 text-lg">
+          <a href="tel:+74950000000" class="flex items-center gap-5 hover:text-[#FFD400] transition">
+            <span class="w-8 h-8 rounded-full border border-[#FFD400] text-[#FFD400] flex items-center justify-center text-sm">☎</span>
+            <span>+7 (495) 000-00-00</span>
+          </a>
+          <a href="mailto:info@gurmaniya-food.ru" class="flex items-center gap-5 hover:text-[#FFD400] transition">
+            <span class="w-8 h-8 rounded-full border border-[#FFD400] text-[#FFD400] flex items-center justify-center text-sm">✉</span>
+            <span>info@gurmaniya-food.ru</span>
+          </a>
+          <a href="https://t.me/" target="_blank" rel="noopener" class="flex items-center gap-5 hover:text-[#FFD400] transition">
+            <span class="w-8 h-8 rounded-full border border-[#FFD400] text-[#FFD400] flex items-center justify-center text-sm">➤</span>
+            <span>Телеграм</span>
+          </a>
+          <div class="flex items-start gap-5">
+            <span class="w-8 h-8 rounded-full border border-[#FFD400] text-[#FFD400] flex items-center justify-center text-sm shrink-0 mt-1">📍</span>
+            <span class="leading-snug">г. Москва,<br>БЦ «ПОЛЛАРС» (Класс «Б+»)</span>
+          </div>
+        </div>
       </div>
-      <div class="text-sm text-slate-500">
-        © <span id="year"></span> ООО «Гурмания». Все права защищены.
+
+      <div class="mt-20 pt-8 border-t border-neutral-900 text-xs text-neutral-500">
+        ООО «Гурмания» • Все права защищены
       </div>
     </div>
   </footer>
 
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const peopleRange = document.getElementById('peopleRange');
-    const peopleCountLabel = document.getElementById('peopleCountLabel');
-    const daysSelect = document.getElementById('daysSelect');
-    const dailyTotal = document.getElementById('dailyTotal');
-    const monthlyTotal = document.getElementById('monthlyTotal');
-    const priceBtns = document.querySelectorAll('.price-btn');
-    const formatBtns = document.querySelectorAll('.format-btn');
-    let currentPrice = 400;
-
-    function formatRub(num) {
-      return num.toLocaleString('ru-RU') + ' ₽';
-    }
-
-    function updateCalc() {
-      const people = parseInt(peopleRange.value, 10);
-      const days = parseInt(daysSelect.value, 10);
-      peopleCountLabel.textContent = people.toLocaleString('ru-RU') + ' чел.';
-      const daySum = people * currentPrice;
-      const monthSum = daySum * days;
-      dailyTotal.textContent = formatRub(daySum);
-      monthlyTotal.textContent = formatRub(monthSum);
-    }
-
-    peopleRange.addEventListener('input', updateCalc);
-    daysSelect.addEventListener('change', updateCalc);
-
-    priceBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        priceBtns.forEach(b => {
-          b.classList.remove('active', 'border-2', 'border-emerald-600', 'bg-emerald-50');
-          b.classList.add('border', 'border-slate-200');
-        });
-        btn.classList.remove('border', 'border-slate-200');
-        btn.classList.add('active', 'border-2', 'border-emerald-600', 'bg-emerald-50');
-        currentPrice = parseInt(btn.dataset.price, 10);
-        updateCalc();
-      });
-    });
-
-    formatBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        formatBtns.forEach(b => {
-          b.classList.remove('active', 'border-2', 'border-emerald-600', 'bg-emerald-50', 'text-emerald-900');
-          b.classList.add('border', 'border-slate-200', 'text-slate-700');
-        });
-        btn.classList.remove('border', 'border-slate-200', 'text-slate-700');
-        btn.classList.add('active', 'border-2', 'border-emerald-600', 'bg-emerald-50', 'text-emerald-900');
-      });
-    });
-
-    document.getElementById('leadForm').addEventListener('submit', function(e) {
+    document.getElementById('calcForm').addEventListener('submit', function(e) {
       e.preventDefault();
-      document.getElementById('formSuccess').classList.remove('hidden');
+      document.getElementById('formNotice').classList.remove('hidden');
       this.reset();
-      updateCalc();
     });
-
-    updateCalc();
   </script>
 </body>
 </html>
